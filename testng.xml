@@ -1,0 +1,6 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="CQC Mobile UI Automation" parallel="none" verbose="1">
+    <test name="Android v2.2.0 - Assignment Steps 01-20" preserve-order="true">
+        <classes><class name="cqc.tests.MobileUiTest"/></classes>
+    </test>
+</suite>

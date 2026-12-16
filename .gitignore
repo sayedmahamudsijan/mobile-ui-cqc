@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+*.apk
+*.exe
+*.zip
+*.log
+.DS_Store
+Thumbs.db
